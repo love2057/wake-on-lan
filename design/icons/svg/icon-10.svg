@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect x="0" y="0" width="512" height="512" rx="116" fill="#1A1A18"/>
+  <rect x="101" y="110" width="40" height="40" rx="6" fill="#F5F2EA"/>
+  <rect x="155" y="110" width="40" height="40" rx="6" fill="#F5F2EA"/>
+  <rect x="209" y="110" width="40" height="40" rx="6" fill="#F5F2EA"/>
+  <rect x="263" y="110" width="40" height="40" rx="6" fill="#F5F2EA"/>
+  <rect x="317" y="110" width="40" height="40" rx="6" fill="#F5F2EA"/>
+  <rect x="371" y="110" width="40" height="40" rx="6" fill="#F5F2EA"/>
+  <circle cx="175" cy="220" r="13" fill="#F5F2EA"/>
+  <circle cx="229" cy="220" r="13" fill="#F5F2EA"/>
+  <circle cx="283" cy="220" r="13" fill="#F5F2EA"/>
+  <circle cx="337" cy="220" r="13" fill="#F5F2EA"/>
+  <circle cx="175" cy="274" r="13" fill="#F5F2EA"/>
+  <circle cx="229" cy="274" r="13" fill="#F5F2EA"/>
+  <circle cx="283" cy="274" r="13" fill="#F5F2EA"/>
+  <circle cx="337" cy="274" r="13" fill="#F5F2EA"/>
+  <circle cx="175" cy="328" r="13" fill="#F5F2EA"/>
+  <circle cx="229" cy="328" r="13" fill="#F5F2EA"/>
+  <circle cx="283" cy="328" r="13" fill="#F5F2EA"/>
+  <circle cx="337" cy="328" r="13" fill="#F5F2EA"/>
+  <circle cx="175" cy="382" r="13" fill="#F5F2EA"/>
+  <circle cx="229" cy="382" r="13" fill="#F5F2EA"/>
+  <circle cx="283" cy="382" r="13" fill="#F5F2EA"/>
+  <circle cx="337" cy="382" r="15" fill="#C00000"/>
+</svg>

@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>远程唤醒 · 图标方案（10 选）</title>
+<style>
+  :root {
+    --paper: #F2F1ED;
+    --card: #FCFBF8;
+    --border: #DFDAD0;
+    --ink: #171716;
+    --muted: #74706A;
+    --faint: #A29D94;
+    --red: #C00000;
+    --mono: "SFMono-Regular", "JetBrains Mono", Consolas, "Liberation Mono", Menlo, monospace;
+    --sans: -apple-system, "PingFang SC", "HarmonyOS Sans SC", "Microsoft YaHei", "Noto Sans CJK SC", "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--paper); color: var(--ink); }
+  body { font-family: var(--sans); -webkit-font-smoothing: antialiased; }
+  .page { max-width: 1120px; margin: 0 auto; padding: 46px 28px 56px; }
+  header { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; padding-bottom: 22px; border-bottom: 1px solid var(--border); }
+  .kicker { font-family: var(--mono); font-size: 11px; letter-spacing: 1.8px; color: var(--muted); margin: 0 0 12px; }
+  h1 { margin: 0; font-size: 30px; line-height: 1.22; font-weight: 650; letter-spacing: 1.5px; }
+  h1 small { display: block; margin-top: 6px; font-size: 12px; font-weight: 500; letter-spacing: 2px; color: var(--muted); font-family: var(--mono); }
+  .default-note { display: flex; align-items: center; gap: 10px; font-size: 13px; letter-spacing: 1.2px; color: var(--ink); white-space: nowrap; padding-bottom: 4px; }
+  .default-note i { width: 9px; height: 9px; border-radius: 50%; background: var(--red); display: inline-block; }
+  .default-note b { font-weight: 650; }
+  .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 26px; }
+  .card { display: flex; gap: 18px; align-items: center; background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 16px 18px 16px 16px; }
+  .card.is-default { border-color: var(--ink); }
+  .thumb { flex: 0 0 auto; width: 128px; height: 128px; border-radius: 28px; overflow: hidden; line-height: 0; }
+  .thumb img { display: block; width: 128px; height: 128px; }
+  .meta { min-width: 0; }
+  .line1 { display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px; }
+  .num { font-family: var(--mono); font-size: 12px; letter-spacing: 1px; color: var(--muted); }
+  .name { margin: 0; font-size: 17px; font-weight: 650; letter-spacing: 1.2px; }
+  .en { font-family: var(--mono); font-size: 10.5px; letter-spacing: 1.2px; color: var(--faint); text-transform: uppercase; }
+  .badge { font-size: 10.5px; letter-spacing: 1.2px; color: var(--card); background: var(--ink); border-radius: 4px; padding: 3px 7px 2px; }
+  .desc { margin: 8px 2px 0 0; font-size: 12.5px; line-height: 1.72; color: var(--muted); letter-spacing: .2px; }
+  footer { margin-top: 30px; padding-top: 18px; border-top: 1px solid var(--border); font-size: 11.5px; line-height: 1.8; color: var(--faint); letter-spacing: .4px; }
+  footer b { color: var(--muted); font-weight: 600; }
+  @media (max-width: 760px) {
+    .page { padding: 28px 16px 36px; }
+    header { flex-direction: column; align-items: flex-start; }
+    .grid { grid-template-columns: 1fr; }
+    h1 { font-size: 24px; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <div>
+      <p class="kicker">WAKE-ON-LAN · ICON SYSTEM / 10 OPTIONS</p>
+      <h1>远程唤醒 · 图标方案<small>暖纸白 / 墨黑 / 暖灰 · 一抹朱红 #C00000 只做状态点</small></h1>
+    </div>
+    <div class="default-note"><i></i>当前默认：<b>01 脉冲环</b></div>
+  </header>
+  <main class="grid">
+      <article class="card is-default">
+        <div class="thumb"><img src="icons/icon-01.png" width="128" height="128" alt="图标方案 01 脉冲环"></div>
+        <div class="meta">
+          <div class="line1"><span class="num">01</span><h2 class="name">脉冲环</h2><span class="en">Pulse Ring</span><span class="badge">当前默认</span></div>
+          <p class="desc">暖纸底上的墨色开口圆环，缺口处一点朱红像被点亮的电源灯；最克制，也最耐看。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="icons/icon-02.png" width="128" height="128" alt="图标方案 02 信号弧"></div>
+        <div class="meta">
+          <div class="line1"><span class="num">02</span><h2 class="name">信号弧</h2><span class="en">Signal Arcs</span></div>
+          <p class="desc">从一枚原点向右上方扩散的三道信号弧，把「远程把唤醒信号送进内网」画成一个动作。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="icons/icon-03.png" width="128" height="128" alt="图标方案 03 负形电源"></div>
+        <div class="meta">
+          <div class="line1"><span class="num">03</span><h2 class="name">负形电源</h2><span class="en">Power Negative</span></div>
+          <p class="desc">实心黑圆里挖出电源符号的负形，用反白讲「开机」，任何尺寸下都一眼可辨。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="icons/icon-04.png" width="128" height="128" alt="图标方案 04 方波脉冲"></div>
+        <div class="meta">
+          <div class="line1"><span class="num">04</span><h2 class="name">方波脉冲</h2><span class="en">Square Pulse</span></div>
+          <p class="desc">一条方波从基线抬起又落回，末端收在一颗朱红点上——唤醒脉冲最直白的抽象。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="icons/icon-05.png" width="128" height="128" alt="图标方案 05 破晓"></div>
+        <div class="meta">
+          <div class="line1"><span class="num">05</span><h2 class="name">破晓</h2><span class="en">Daybreak</span></div>
+          <p class="desc">地平线、半轮太阳与五道短光芒：破晓即「叫醒」，十套里唯一带叙事温度的一套。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="icons/icon-06.png" width="128" height="128" alt="图标方案 06 开关"></div>
+        <div class="meta">
+          <div class="line1"><span class="num">06</span><h2 class="name">开关</h2><span class="en">Toggle On</span></div>
+          <p class="desc">描边胶囊开关，滑块推到 ON 一侧，借用每个人对系统开关的公共记忆。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="icons/icon-07.png" width="128" height="128" alt="图标方案 07 折叠箭头"></div>
+        <div class="meta">
+          <div class="line1"><span class="num">07</span><h2 class="name">折叠箭头</h2><span class="en">Fold Arrow</span></div>
+          <p class="desc">向上箭头沿中轴折成两半，左黑右灰形成折纸般的受光面，方向感最强。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="icons/icon-08.png" width="128" height="128" alt="图标方案 08 极简 W"></div>
+        <div class="meta">
+          <div class="line1"><span class="num">08</span><h2 class="name">极简 W</h2><span class="en">Mark W</span></div>
+          <p class="desc">四笔构成的几何 W，把 Wake 的首字母做成一个利落的记号，最像品牌字标。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="icons/icon-09.png" width="128" height="128" alt="图标方案 09 刻度环"></div>
+        <div class="meta">
+          <div class="line1"><span class="num">09</span><h2 class="name">刻度环</h2><span class="en">Dial Ring</span></div>
+          <p class="desc">圆环、十二道刻线与中心圆点，像一只拨到唤醒时刻的仪表，精密、冷静。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="thumb"><img src="icons/icon-10.png" width="128" height="128" alt="图标方案 10 魔术包矩阵"></div>
+        <div class="meta">
+          <div class="line1"><span class="num">10</span><h2 class="name">魔术包矩阵</h2><span class="en">Packet Matrix</span></div>
+          <p class="desc">上排六枚方块是 0xFF 同步头，下方 4×4 十六个圆点是 16 次 MAC 重复——整枚图标就是魔术包本身。</p>
+        </div>
+      </article>
+  </main>
+  <footer>
+    10 套方案共用同一套视觉语言：暖纸白 <b>#F2F1ED</b>、墨黑 <b>#141413</b>、暖灰 <b>#9C978D</b>，仅在 01 / 04 / 09 / 10 中以极少量朱红 <b>#C00000</b> 作状态点；不含绿色与渐变。<br>
+    每枚图标为 512×512 PNG（圆角 116px），默认方案 01 已做成 Android 自适应图标（前景矢量 + 暖纸底 + monochrome 层），可直接替换 <b>res/mipmap-anydpi-v26/ic_launcher.xml</b> 的前景资源切换方案。
+  </footer>
+</div>
+</body>
+</html>

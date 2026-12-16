@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  方案 01 · 脉冲环（默认图标）
+  暖纸底 + 墨色开口圆环 + 右侧缺口处一颗朱红「电源指示」点。
+  108dp 画布中图形收敛在中央 60dp 安全区内，圆环半径 24，描边 6，圆头。
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 开口圆环：从 16° 顺时针绕 328° 到 344°，缺口朝右 -->
+    <path
+        android:pathData="M77.07,60.62 A24,24 0 1 1 77.07,47.38"
+        android:strokeColor="#141413"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+
+    <!-- 朱红状态点：落在右侧缺口正中 -->
+    <path
+        android:pathData="M78,54 m-5.5,0 a5.5,5.5 0 1,1 11,0 a5.5,5.5 0 1,1 -11,0"
+        android:fillColor="#C00000" />
+</vector>

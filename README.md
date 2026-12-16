@@ -126,7 +126,7 @@ app/src/main/java/com/longge/wol/
     ├── Field.kt               自定义输入字段
     ├── ProfileSection.kt      常用设备列表 / 卡片 / 空状态 / 删除确认对话框
     └── Screen.kt              单页主界面
-app/src/test/java/com/longge/wol/   JVM 单测：core 10 个测试类 45 例 + data 1 个测试类 8 例，合计 53 例
+app/src/test/java/com/longge/wol/   JVM 单测：core 45 例 + data 8 例，合计 53 例（11 个测试套件）
 design/icons/                       10 套图标 SVG / HTML 源、生成脚本、预览页
 screenshots/                        README 所用界面截图
 ```
